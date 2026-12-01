@@ -1,0 +1,4 @@
+﻿componente;variavel;n;p05;p25;mediana;p75;p95;referencia;direcao
+chuva;chuva_apac_anual_mm;1955;310,68;551,05;795,0;1170,65;1952,6899999999998;184 municipios, 2014-2024, valores validos por componente;"magnitude observada; nao risco"
+temperatura;temperatura_nasa_c;2024;23,58;24,49;25,334699999999998;26,28745;27,120275;184 municipios, 2014-2024, valores validos por componente;"magnitude observada; nao risco"
+vegetacao;vegetacao_natural_pct;2024;8,47298;21,139474999999997;36,38695;66,35900000000001;82,20268;184 municipios, 2014-2024, valores validos por componente;"magnitude observada; nao risco"

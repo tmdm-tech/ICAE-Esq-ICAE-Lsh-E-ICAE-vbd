@@ -1,0 +1,14 @@
+# ICAE-Esq — funções de adequabilidade dos três eixos
+Fechamento operacional para Produto 1. Pernambuco continental, referência fixa 2014–2024.
+## H — chuva acumulada anual APAC
+S(x;a,b) = max(0,min(1,(x-a)/(b-a))).
+H = S(R;310,68;1952,69), usando no código a precisão original do arquivo de parâmetros. R em mm/ano, exigindo 12 meses. H cresce dentro da faixa de referência e satura nos extremos. É um indicador relativo de aporte pluviométrico, não uma curva causal ou um limiar de transmissão. Não se presume que extremos de chuva favoreçam a transmissão; o modelo não distingue efeitos de excesso de chuva nem sazonalidade no escore anual.
+## T — adequabilidade térmica
+T = g(theta)/max(g), theta = temperatura média anual do ar (NASA; 12 meses), g = curva mecanística de R0 de S. mansoni de Aslan et al. (2024), arquivo original sch_mansoni_results.csv, colunas Temperature e Our Prediction, interpolação linear entre pontos, sem extrapolação. O máximo tabulado ocorre em 25,45832 °C. O estudo encontrou ótimo ~25,5 °C (IC/intervalo de credibilidade 95% 23,1–27,3 °C). A temperatura do ar representa aproximação à exposição térmica ambiental; a curva não estima liberação isolada de cercárias nem prevalência de PE. Os percentis térmicos já consolidados (23,58–27,120275 °C) continuam disponíveis como medida descritiva, mas não definem limites biológicos.
+## P — condição da paisagem
+P = 1 - S(V;8,47298;82,20268), V = percentual de vegetação natural MapBiomas. P expressa menor cobertura vegetal relativa ao painel estadual; nunca equivale à área urbana, desmatamento histórico ou aumento causal comprovado do risco. Vegetação naturalmente esparsa também pode produzir P alto. A direção inversa é a hipótese do índice e uma convenção operacional, não um efeito biológico universal.
+## Agregação preservada
+ICAE-Esq = T(H+P-HP). Todos os componentes em [0,1]. H e P podem compensar-se parcialmente segundo a fórmula preexistente; nenhuma pontuação estabelece presença ou ausência de transmissão. Ausências não são zero. A etapa atual calcula H, T, P, não a agregação ou comparação epidemiológica. Nenhuma classificação, PCE, IVS, queimadas ou outro eixo entra nas funções. As definições de H e P operacionalizam as hipóteses acordadas sem novos limiares biológicos; T usa a curva independente recuperada. O índice é ambiental relativo e não é uma probabilidade validada.
+## Referência
+Aslan IH et al. Re-assessing thermal response of schistosomiasis transmission risk: Evidence for a higher thermal optimum than previously predicted. PLoS Negl Trop Dis. 2024;18(6):e0011836. https://doi.org/10.1371/journal.pntd.0011836. Código: https://github.com/ibrahimhalilaslan/Thermal_sensitive_schistosomiasis_model
+Executar python calcular_componentes.py com pandas/numpy. Arquivos CSV de painel usam BOM, separador ponto e vírgula e decimal vírgula; curva publicada usa vírgula e ponto decimal.
