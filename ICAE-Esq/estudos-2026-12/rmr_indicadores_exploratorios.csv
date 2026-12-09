@@ -1,0 +1,15 @@
+codigo_ibge;municipio;ICAE_medio_2021_2024;I_local;p_local;q_FDR;classe_LISA_FDR;classificacao_epidemiologica_2026;status_serie
+2610707;Paulista;0,747189;7,511222;0,0002;0,004200;Alto-Alto;Endêmico;4_ANOS
+2607901;Jaboatão dos Guararapes;0,737636;7,214151;0,0002;0,004200;Alto-Alto;Endêmico;4_ANOS
+2602902;Cabo de Santo Agostinho;0,735358;5,839415;0,0006;0,010080;Alto-Alto;Endêmico;4_ANOS
+2611606;Recife;0,692535;7,541470;0,0002;0,004200;Alto-Alto;Focal;4_ANOS
+2607604;Ilha de Itamaracá;0,684722;6,357272;0,0002;0,004200;Alto-Alto;Endêmico;4_ANOS
+2607208;Ipojuca;0,652239;3,186204;0,0116;0,141120;Não significativo;Endêmico;4_ANOS
+2606804;Igarassu;0,613434;5,547749;0,0002;0,004200;Alto-Alto;Endêmico;4_ANOS
+2609600;Olinda;0,608081;5,461102;0,0002;0,004200;Alto-Alto;Endêmico;4_ANOS
+2600054;Abreu e Lima;0,579142;4,059735;0,0006;0,010080;Alto-Alto;Endêmico;4_ANOS
+2613701;São Lourenço da Mata;0,567388;3,249299;0,0020;0,030545;Alto-Alto;Endêmico;4_ANOS
+2607752;Itapissuma;0,560852;2,842202;0,0048;0,067200;Não significativo;Endêmico;4_ANOS
+2603454;Camaragibe;0,557228;4,497530;0,0002;0,004200;Alto-Alto;Endêmico;4_ANOS
+2609402;Moreno;0,456413;2,452843;0,0002;0,004200;Alto-Alto;Endêmico;4_ANOS
+2601052;Araçoiaba;;;;;Sem série completa;Endêmico;PARCIAL_SEM_IMPUTACAO
