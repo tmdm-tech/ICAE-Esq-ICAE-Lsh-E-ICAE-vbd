@@ -8,6 +8,9 @@ ICAE-Esq = H × T × (0,5 + 0,5P), com H, T e P em [0,1]. No relatório técnico
 ### Conteúdo publicado
 - [resultados_regionais.md](resultados_regionais.md): recortes da RMR, Mata e Agreste e resultados de Moran Local.
 - [rmr_indicadores_exploratorios.csv](rmr_indicadores_exploratorios.csv): 14 municípios da RMR, valores e classes de referência estadual reproduzidos da tabela de auditoria.
+- [mata_alto_alto_exploratorio_10.csv](mata_alto_alto_exploratorio_10.csv): dez agrupamentos exploratórios da Mata sem sobrevivência à FDR.
+- [agreste_17_municipios_focais.csv](agreste_17_municipios_focais.csv): focais segundo SES-PE 2026 e seu status de série/LISA.
+- [top10_componentes_HTP_moran.csv](top10_componentes_HTP_moran.csv): componentes e classes LISA dos dez municípios de maior índice, agregados municipais.
 - [proposta_quadrienal_2027_2030.md](proposta_quadrienal_2027_2030.md): diretriz, meios de integração epidemiológico-ambiental e resultados previstos.
 - [auditoria_limitacoes.md](auditoria_limitacoes.md): limitações, conflitos de versões, pendências de fonte e decisão de publicação.
 - [bibliografia_curada.md](bibliografia_curada.md): seleção bibliográfica pertinente.
