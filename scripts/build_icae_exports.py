@@ -66,4 +66,9 @@ for fp in sorted(DST.rglob("*")):
             "sha256": hashlib.sha256(fp.read_bytes()).hexdigest(),
         })
 (DST / "manifesto.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+assert len(pdfs) == 15, "Atlas incompleto: esperados 15 mapas"
+assert len(list(PNG.glob("*.png"))) == 15, "Exportação PNG incompleta"
+assert len(list(GPKG.glob("*.gpkg"))) == 2, "GeoPackages ausentes"
+assert (DST / "Pacote_Cartografico_ICAE_Esq_2021_2024.zip").stat().st_size > 10000, "ZIP inválido"
+assert (DST / "Atlas_ICAE_Esq_Mapas_Vetoriais.pdf").stat().st_size > 10000, "PDF inválido"
 print(f"Exportados {len(pdfs)} PNGs, {len(list(GPKG.glob('*.gpkg')))} GeoPackages e um PDF atlas.")
