@@ -1,30 +1,30 @@
 # Estudos do ICAE-Esq — dezembro de 2026
 
-**Status: documentação de uma análise exploratória de apoio à programação quadrienal (2027–2030).** Materiais registram os achados discutidos e revisões metodológicas; não substituem a matriz numérica original nem uma execução atual dos scripts.
+**Trabalho exploratório de apoio ao planejamento quadrienal de exames coproscópicos (2027–2030).**
 
-### Fórmula desta variante
-ICAE-Esq = H × T × (0,5 + 0,5P), com H, T e P em [0,1]. No relatório técnico de dezembro, H corresponde ao componente hidroclimático, T ao térmico, P ao de paisagem. A nomenclatura, as funções ambientais e a fonte de cada componente devem ser conferidas no banco de entrada antes de qualquer recálculo. **A fórmula é distinta do modelo anterior neste repositório**: T × (H + P − HP). Nunca anexar os resultados de um modelo ao outro sem recalcular.
+## Entregas cartográficas acessíveis
+- [Download: pacote cartográfico PNG + GPKG + PDF (ZIP)](exportados/Pacote_Cartografico_ICAE_Esq_2021_2024.zip)
+- [Atlas de 15 mapas em PDF](exportados/Atlas_ICAE_Esq_Mapas_Vetoriais.pdf)
+- [15 mapas PNG](exportados/png/) • [15 SVG editáveis](mapas-svg/) • [2 GeoPackages](exportados/gpkg/) • [2 GeoJSON](geojson/)
+- [Manifesto das exportações](exportados/manifesto.json)
+- [Inventário do publicado e do que ainda falta](inventario_entregas.md)
 
-### Conteúdo publicado
-- [resultados_regionais.md](resultados_regionais.md): recortes da RMR, Mata e Agreste e resultados de Moran Local.
-- [rmr_indicadores_exploratorios.csv](rmr_indicadores_exploratorios.csv): 14 municípios da RMR, valores e classes de referência estadual reproduzidos da tabela de auditoria.
-- [mata_alto_alto_exploratorio_10.csv](mata_alto_alto_exploratorio_10.csv): dez agrupamentos exploratórios da Mata sem sobrevivência à FDR.
-- [agreste_17_municipios_focais.csv](agreste_17_municipios_focais.csv): focais segundo SES-PE 2026 e seu status de série/LISA.
-- [top10_componentes_HTP_moran.csv](top10_componentes_HTP_moran.csv): componentes e classes LISA dos dez municípios de maior índice, agregados municipais.
-- [proposta_quadrienal_2027_2030.md](proposta_quadrienal_2027_2030.md): diretriz, meios de integração epidemiológico-ambiental e resultados previstos.
-- [auditoria_limitacoes.md](auditoria_limitacoes.md): limitações, conflitos de versões, pendências de fonte e decisão de publicação.
-- [bibliografia_curada.md](bibliografia_curada.md): seleção bibliográfica pertinente.
-- [scripts/moran_local_referencia_estadual.py](scripts/moran_local_referencia_estadual.py): implementação reexecutável com entradas oficiais, não execução nova.
-- [requirements.txt](requirements.txt): dependências sugeridas.
-- [inventario_entregas.md](inventario_entregas.md): arquivos produzidos na análise mas ainda não carregados neste repositório.
+## Resultados e reprodução
+- [Síntese das três mesorregiões](resultados_regionais.md).
+- [Tabela municipal da RMR](rmr_indicadores_exploratorios.csv).
+- [Dez Alto–Alto exploratórios na Mata](mata_alto_alto_exploratorio_10.csv).
+- [17 municípios focais do Agreste](agreste_17_municipios_focais.csv).
+- [Top 10 municipal H/T/P](top10_componentes_HTP_moran.csv).
+- [Proposta de programação quadrienal](proposta_quadrienal_2027_2030.md).
+- [Auditoria das limitações e de lacunas](auditoria_limitacoes.md).
+- [Bibliografia](bibliografia_curada.md).
+- [Código de Moran Local](scripts/moran_local_referencia_estadual.py) e [dependências](requirements.txt).
 
-### Critérios fundamentais
-- Série 2021–2024, média somente quando os quatro anos estão completos, sem converter ausência em zero.
-- Moran Local municipal de 168 municípios com quadriênio completo no universo de referência estadual.
-- Matriz KNN k=4, 4.999 permutações condicionais, p exploratório < 0,05 e FDR Benjamini–Hochberg em todos os testes estaduais.
-- Mesorregiões funcionam como recorte **de apresentação**, não como universo do cálculo estadual.
-- Classificação de município focal é dado epidemiológico externo e **não** entra no ICAE-Esq.
-- Geometrias reproduzidas da API do IBGE foram usadas nos primeiros mapas; a edição vetorial oficial de 2024 requer validação final.
-- ICAE-Esq não representa transmissão observada, prevalência ou risco clínico calculado.
+## Versionamento metodológico obrigatório
+As cartas da análise de dezembro foram apresentadas com **ICAE-Esq = H × T × (0,5 + 0,5P)**, distinta da versão consolidada anterior deste repositório: **ICAE-Esq = T × (H + P − H × P)**. Não misturar índices de versões diferentes. Confrontar definições, fontes ambientais, anos e dados antes de realizar nova inferência.
 
-**Não publicar PDFs institucionais, dados SISPCE/SINAN por localidade ou contratos OPAS neste repositório público sem revisão de acesso e autorização.**
+## Especificação estatística
+Médias de 2021–2024 com observação anual completa; Moran Local calculado na referência estadual de 168 municípios, KNN k=4, 4.999 permutações, p exploratório <0,05 e correção FDR-BH. RMR (14 municípios / 13 completos): 11 Alto–Alto após FDR. Mata (43/38): 10 Alto–Alto exploratórios, zero após FDR. Agreste (71/63): zero significativos pelo critério estadual, 17 focais segundo classificação epidemiológica SES-PE.
+
+## Qualidade cartográfica e confidencialidade
+As geometrias foram **reproduzidas da API IBGE**, com simplificações para visualização; ainda **não homologadas** contra a malha oficial IBGE 2024. Essas cartas são novas exportações programáticas, não os PNGs originais. Não interpretar adequabilidade como transmissão confirmada. O repositório é **público**: não inserir bancos SISPCE/SINAN restritos, documentos contratuais ou materiais institucionais não autorizados.

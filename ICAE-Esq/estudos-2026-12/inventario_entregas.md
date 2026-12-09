@@ -1,17 +1,21 @@
-# Inventário de entregas do trabalho de dezembro/2026
+# Inventário atualizado de entregas — dezembro de 2026
 
-Os materiais abaixo foram preparados no ambiente da análise, mas **não foram transferidos como arquivos binários para este repositório**. Nomes para rastreabilidade, não links nem garantias de acesso externo.
+## Disponíveis neste repositório
+- **15 mapas SVG** reconstituídos de geometrias reproduzidas da API IBGE e resultados municipais agregados; não são cópias dos PNGs originais do Produto 1.
+- **15 mapas PNG** exportados automaticamente, em `exportados/png/`.
+- **2 arquivos GeoPackage** exportados, em `exportados/gpkg/`: 128 municípios (RMR, Mata e Agreste) e 10 municípios para H/T/P.
+- **2 GeoJSON** (128 e 10 municípios), em `geojson/`.
+- **Atlas PDF** das 15 cartas vetoriais e **pacote ZIP** dos arquivos cartográficos em `exportados/`.
+- Scripts Python de Moran Local e exportação; dependências; tabelas H/T/P, RMR, Mata exploratória e municípios focais do Agreste; metodologia, limitações e bibliografia.
 
-| Conjunto | Arquivos/artefatos existentes na sessão | Estado de publicação |
-|---|---|---|
-| Moran RMR | REVISAO_RMR_MORAN_ICAE_ESQ_2021_2024.zip; mapas RMR e tabela CSV | Resumo e CSV municipal publicados aqui; imagens e GeoPackage não enviados |
-| Moran Mata/Agreste | MORAN_ICAE_MATA_AGRESTE_REVISAO_ESTADUAL_FOCAIS_2021_2024.zip; AGRESTE_LISA_REFERENCIA_ESTADUAL_PADRONIZADO_2021_2024.zip | Síntese publicada; PNG/GPKG não enviados |
-| Moran dos H/T/P | MORAN_MUNICIPAL_HTP_TOP10_2021_2024.zip | Resumo metodológico publicado; rasters/vetores/PNG não enviados |
-| Auditoria dos dez | SIG_AUDITORIA_REAL_TOP10_2024.zip; ICAE_TOP10_MALHAS_T_NASA_AUDITORIA_2021_2024.zip | Pendências documentadas; vetores/PNG não enviados |
-| Extrações ambientais | ICAE_TOP10_Extracao_Verificada_2021_2024.zip | Dados por posto/localidade não enviados por cautela de escopo/acesso |
-| Produto 1 técnico | Produto1_Documento_Tecnico_Vigilancia_Esquistossomose_PE_2026_capa_corrigida.pdf; versão original | Não enviados ao repositório público por conter materiais institucionais/contratuais e resultados pendentes de validação |
-| Matriz quadrienal | OPAS_Matriz_Integrada_ICAE_Cenarios_PCE_SINAN_Pactuacao_2027_2030.xlsx | Não enviada: base de trabalho restrita; apenas diretrizes do quadro publicadas |
-| Capa e ilustrações | Vigilância da Esquistossomose em Pernambuco (PNG) | Não enviada; consta no PDF institucional |
-| Bibliografia e redação | Discussão, introdução citada, quadros, legendas e referências | Sínteses e seleção bibliográfica publicadas em Markdown |
+### Acesso
+[Pacote ZIP](exportados/Pacote_Cartografico_ICAE_Esq_2021_2024.zip) · [PDF atlas](exportados/Atlas_ICAE_Esq_Mapas_Vetoriais.pdf) · [Mapas PNG](exportados/png/) · [GeoPackages](exportados/gpkg/) · [GeoJSON](geojson/).
 
-Para publicação dos arquivos pendentes: validar versões, examinar licenças e dados, obter autorização quando houver informação contratual ou de vigilância restrita e utilizar ferramenta de upload binário autenticada.
+## Arquivos originais não transferidos
+Os arquivos **originais** de análise usados na sessão (e não os derivados vetoriais publicados) ainda não estão presentes no repositório: `REVISAO_RMR_MORAN_ICAE_ESQ_2021_2024.zip`, `MORAN_ICAE_MATA_AGRESTE_REVISAO_ESTADUAL_FOCAIS_2021_2024.zip`, `AGRESTE_LISA_REFERENCIA_ESTADUAL_PADRONIZADO_2021_2024.zip`, `MORAN_MUNICIPAL_HTP_TOP10_2021_2024.zip`, `SIG_AUDITORIA_REAL_TOP10_2024.zip`, `ICAE_TOP10_MALHAS_T_NASA_AUDITORIA_2021_2024.zip`, PNG originais e documentos técnicos internos. Não afirmar que as exportações equivalem bit a bit aos originais.
+
+## Arquivos de acesso condicionado
+Não foram enviados ao **repositório público** os bancos restritos SISPCE/SINAN, planilhas operacionais por localidade, documentos contratuais da OPAS ou o relatório institucional integral. Qualquer publicação depende da verificação de restrições de dados, licenças e autorização pertinente.
+
+## Limitações
+Os mapas são produtos exploratórios. A malha vetorial original do IBGE 2024 deve ser validada; a diferença de fórmulas do ICAE-Esq deve ser resolvida; o Moran usa universo estadual de 168 municípios no recorte com séries completas.
