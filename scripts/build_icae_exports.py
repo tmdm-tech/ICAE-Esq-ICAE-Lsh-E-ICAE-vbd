@@ -10,6 +10,7 @@ import json
 import cairosvg
 import geopandas as gpd
 from pypdf import PdfReader, PdfWriter
+from zipfile import ZipFile, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "ICAE-Esq" / "estudos-2026-12"
@@ -46,6 +47,12 @@ for geofile in sorted(SRC_GEOM.glob("*.geojson")):
     if gdf.crs is None:
         gdf = gdf.set_crs("EPSG:4326")
     gdf.to_file(output, driver="GPKG", layer=layer, index=False)
+
+# Um pacote único para acesso aos binários públicos reconstruídos.
+with ZipFile(DST / "Pacote_Cartografico_ICAE_Esq_2021_2024.zip", "w", compression=ZIP_DEFLATED, compresslevel=7) as bundle:
+    for fp in sorted(DST.rglob("*")):
+        if fp.is_file() and fp.suffix.lower() in {".png", ".gpkg", ".pdf"}:
+            bundle.write(fp, arcname=str(fp.relative_to(DST)))
 
 manifest = {
     "notice": "Exportações técnicas preliminares; contornos derivados de reprodução da API IBGE, não homologados como IBGE 2024. Arquivos reconstruídos a partir dos SVG/GeoJSON, não são os binários originais do relatório.",
