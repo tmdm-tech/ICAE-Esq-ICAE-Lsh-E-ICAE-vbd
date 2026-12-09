@@ -1,0 +1,95 @@
+{
+  "notice": "Exportações técnicas preliminares; contornos derivados de reprodução da API IBGE, não homologados como IBGE 2024. Arquivos reconstruídos a partir dos SVG/GeoJSON, não são os binários originais do relatório.",
+  "files": [
+    {
+      "path": "exportados/Atlas_ICAE_Esq_Mapas_Vetoriais.pdf",
+      "bytes": 1120405,
+      "sha256": "d52b6777c1e02ae2dda5527da6f0c6b0a50c78aa397735ac2c43b45e4855ad7c"
+    },
+    {
+      "path": "exportados/gpkg/ICAE_Esq_2021_2024_Tres_Regioes.gpkg",
+      "bytes": 380928,
+      "sha256": "892383e0cbac3f698902f8b23f40adbd74c855acc4859a0debe01d80fd799363"
+    },
+    {
+      "path": "exportados/gpkg/Top10_HTP_LISA_municipal.gpkg",
+      "bytes": 131072,
+      "sha256": "48e48b90fc3a79ca929c9f673ae223772cf4fe5f5e4a6237e15d0b085eec42f4"
+    },
+    {
+      "path": "exportados/png/Agreste_exploratorio.png",
+      "bytes": 503707,
+      "sha256": "91a8a525ea4caa5fdb9320f195835b94ccdd2d48aeea647d60d61d880c5c8a25"
+    },
+    {
+      "path": "exportados/png/Agreste_fdr.png",
+      "bytes": 504555,
+      "sha256": "f080a2efe0dcfe4f85cb0e631436bb4d70031d63b1bd09162f8909d1c3a30473"
+    },
+    {
+      "path": "exportados/png/Agreste_indice.png",
+      "bytes": 451430,
+      "sha256": "cf3f231134d193fc19b98be4a7aa495439ee59a02e2a25cb13909840aa240c83"
+    },
+    {
+      "path": "exportados/png/Mata_exploratorio.png",
+      "bytes": 396257,
+      "sha256": "6a27b9e9b05c82f4bc50f5bbf7c711c31942d5f70042d5c4dbb5040675bfe62d"
+    },
+    {
+      "path": "exportados/png/Mata_fdr.png",
+      "bytes": 398477,
+      "sha256": "d23c4bccfb268bc91ce932b09733e9cf2b5d22802a00809a5b230c1601c9df75"
+    },
+    {
+      "path": "exportados/png/Mata_indice.png",
+      "bytes": 363610,
+      "sha256": "cdd4a7d98c8a555e488dd879ebbd64e81c28b972aab7662a709d6a7d1d916d79"
+    },
+    {
+      "path": "exportados/png/RMR_exploratorio.png",
+      "bytes": 255341,
+      "sha256": "7e48e9b766fc57d4cd98e7984ec9d43afb710e33e0b4ba2c089d474302a7c068"
+    },
+    {
+      "path": "exportados/png/RMR_fdr.png",
+      "bytes": 256621,
+      "sha256": "58b4b09b92d638fd142019e3437b6380f2491b45ec418585f11924af77d7484b"
+    },
+    {
+      "path": "exportados/png/RMR_indice.png",
+      "bytes": 252083,
+      "sha256": "e0f7933341bd4ec1fb69b5775798fdbad1e09db7898a83b0619a9d6fdfb82156"
+    },
+    {
+      "path": "exportados/png/Top10_H_distribuicao.png",
+      "bytes": 198312,
+      "sha256": "47bd6c6dee6f0231a0a75e97794325a3cf2a5efa87da909b09aa27aa3791d1a2"
+    },
+    {
+      "path": "exportados/png/Top10_H_moran_FDR.png",
+      "bytes": 204022,
+      "sha256": "8f24dcd16fc5753b5e0b848d21c018338ac4fe8fc62b5fb041558207a8d5b46d"
+    },
+    {
+      "path": "exportados/png/Top10_P_distribuicao.png",
+      "bytes": 203395,
+      "sha256": "5a8ff1715af1c42b7991cec9ec9c11c96873e48359c803f8c28ed1b29c548bcd"
+    },
+    {
+      "path": "exportados/png/Top10_P_moran_FDR.png",
+      "bytes": 207643,
+      "sha256": "e19b237780bb4c8241122ef0dfecb2c6174a4bb0752021b4159b828bb37a6db9"
+    },
+    {
+      "path": "exportados/png/Top10_T_distribuicao.png",
+      "bytes": 198664,
+      "sha256": "ddf9efc2a0c24e303228df006ef7a0e3136bf7232502839b0466f6d6d188bbc0"
+    },
+    {
+      "path": "exportados/png/Top10_T_moran_FDR.png",
+      "bytes": 210547,
+      "sha256": "d157afac57fc255f9e6d293f76077642178be94d957e571ea29b1c2347ff13fc"
+    }
+  ]
+}
