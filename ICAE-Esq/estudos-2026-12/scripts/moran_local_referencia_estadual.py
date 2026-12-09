@@ -49,13 +49,21 @@ def main():
     if municipios[a.codigo].duplicated().any():
         raise ValueError("Há geometria municipal repetida.")
     for tab in (municipios,dados):
-        tab[a.codigo] = tab[a.codigo].astype(str).str.replace(r"\\.0$","",regex=True).str.zfill(7)
+        tab[a.codigo] = tab[a.codigo].astype(str).str.replace(r"\.0$","",regex=True).str.zfill(7)
 
+    # Exigir quatro anos quando há coluna operacional de completude.
+    if "STATUS_QUADRIENIO" in dados.columns:
+        dados.loc[dados["STATUS_QUADRIENIO"].astype(str) != "4_ANOS", a.indicador] = np.nan
+    for tab in (municipios,dados):
+        if tab[a.codigo].duplicated().any():
+            raise ValueError("Há códigos municipais duplicados após padronização.")
     painel = municipios.merge(dados[[a.codigo,a.indicador]], how="left", on=a.codigo,
                              validate="one_to_one")
     painel[a.indicador] = pd.to_numeric(painel[a.indicador], errors="coerce")
     elegiveis = painel[painel[a.indicador].notna()].copy()
     if len(elegiveis) <= a.k: raise ValueError("Poucas unidades válidas.")
+    if len(elegiveis) != 168:
+        print(f"ATENÇÃO: {len(elegiveis)} municípios elegíveis; as análises anteriores usaram 168. Confira os dados e anos.")
     if (elegiveis[a.indicador].max() == elegiveis[a.indicador].min()):
         raise ValueError("Indicador constante, Moran indefinido.")
 
