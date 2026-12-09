@@ -9,17 +9,22 @@
     {
       "path": "exportados/Pacote_Cartografico_ICAE_Esq_2021_2024.zip",
       "bytes": 5670985,
-      "sha256": "1e6ac5ebe7b50b424f703c6bd455fb8448926c25bc2c1dfa8ae78cb6e124ce69"
+      "sha256": "f5aaa8044d44d6e33ca1a70ef13151b074dd3072377028d7cd48f74748baac47"
+    },
+    {
+      "path": "exportados/README.md",
+      "bytes": 1404,
+      "sha256": "3beafee1d94706c40e78779817096b8b993b9173ec6373f6278cc1fb0868ac94"
     },
     {
       "path": "exportados/gpkg/ICAE_Esq_2021_2024_Tres_Regioes.gpkg",
       "bytes": 380928,
-      "sha256": "e638d611991349de69047c0dfe5ac52e41ba0e431c715090eb29bc185b96a9f6"
+      "sha256": "10c1a0c05d5ff70e6008cb8b1c0352d8b02a1a8a5fd298a6d2a38b37c6ab1639"
     },
     {
       "path": "exportados/gpkg/Top10_HTP_LISA_municipal.gpkg",
       "bytes": 131072,
-      "sha256": "aa369bf9f5200faa55e1b5c0a64fc431b606f88b80013de1460ecfc79d0970d3"
+      "sha256": "9b38f2513793dc37815bb965597e39abe53901410a19a125b7c8f54f58b1988e"
     },
     {
       "path": "exportados/png/Agreste_exploratorio.png",
